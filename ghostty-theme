@@ -5,7 +5,7 @@ background = #101010
 foreground = #CECFC9
 
 # Standard colors
-palette = 0=#000000
+palette = 0=#101010
 palette = 1=#D93F37
 palette = 2=#9A9D9A
 palette = 3=#9A9D9A
