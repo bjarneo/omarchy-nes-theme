@@ -1,21 +1,15 @@
-# Omarchy nes Theme
+# NES
 
-This is the retro nes theme for [Omarchy.org](https://omarchy.org), providing a visually appealing configuration set for your Linux desktop environment.
+A retro NES-inspired theme for [Omarchy Quattro](https://github.com/omacom/omarchy).
 
-<p align="center">
-  <img src="theme.png" alt="Nes Theme Preview">
-</p>
+![NES preview](preview.png)
 
-## Installation
-
-To install this theme, simply use the `omarchy-theme-install` command:
+## Install
 
 ```bash
-omarchy-theme-install https://github.com/bjarneo/omarchy-nes-theme
+omarchy theme install https://github.com/bjarneo/omarchy-nes-theme
 ```
 
-## Neovim theme
-[https://github.com/bjarneo/nes.nvim](https://github.com/bjarneo/nes.nvim)
+## Related
 
-## X.com
-[iamdothash](https://x.com/iamdothash)
+- [NES for Neovim](https://github.com/bjarneo/nes.nvim)
